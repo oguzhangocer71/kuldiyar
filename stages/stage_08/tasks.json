@@ -1,0 +1,20 @@
+[
+    {
+        "id":  "S08-T1",
+        "title":  "Kapı doğrulama: combat_feel_ok",
+        "owner":  "pipeline",
+        "done":  false
+    },
+    {
+        "id":  "S08-T2",
+        "title":  "Kanon ID \u0026 karar senkronu (Vertical)",
+        "owner":  "canon",
+        "done":  false
+    },
+    {
+        "id":  "S08-T3",
+        "title":  "Çıktı paketi \u0026 SHA-256 kaydı: Hareket, Saldiri ve Durum Makinesi",
+        "owner":  "release",
+        "done":  false
+    }
+]

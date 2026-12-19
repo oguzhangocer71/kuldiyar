@@ -1,5 +1,9 @@
 {
-    "generated_at":  "2026-12-19T05:46:29.7798630+03:00",
-    "head":  "48c99c0",
-    "stage":  6
+    "stage":  6,
+    "phase":  "Pilot",
+    "title":  "Karcin GLB ve Godot 4 Test",
+    "gate":  "pilot_approved",
+    "status":  "HOLD_GATE",
+    "base_head":  "367c7cd",
+    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
 }

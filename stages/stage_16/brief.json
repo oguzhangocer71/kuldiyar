@@ -1,0 +1,9 @@
+{
+    "stage":  16,
+    "phase":  "AudioLoc",
+    "title":  "Ses Tasarimi ve Yerellestirme",
+    "gate":  "audio_loc_ok",
+    "status":  "QUEUED_READY",
+    "base_head":  "367c7cd",
+    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+}

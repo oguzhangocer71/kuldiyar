@@ -1,0 +1,20 @@
+[
+    {
+        "id":  "S14-T1",
+        "title":  "Kapı doğrulama: scripts_48_ok",
+        "owner":  "pipeline",
+        "done":  false
+    },
+    {
+        "id":  "S14-T2",
+        "title":  "Kanon ID \u0026 karar senkronu (Series)",
+        "owner":  "canon",
+        "done":  false
+    },
+    {
+        "id":  "S14-T3",
+        "title":  "Çıktı paketi \u0026 SHA-256 kaydı: 48 Bolum Senaryo ve Sahne Listesi",
+        "owner":  "release",
+        "done":  false
+    }
+]

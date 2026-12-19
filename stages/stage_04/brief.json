@@ -1,0 +1,9 @@
+{
+    "stage":  4,
+    "phase":  "Infra",
+    "title":  "Git, CRLF ve Rollback Altyapisi",
+    "gate":  "rollback_verified",
+    "status":  "DONE",
+    "base_head":  "367c7cd",
+    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+}

@@ -1,0 +1,9 @@
+{
+    "stage":  10,
+    "phase":  "Vertical",
+    "title":  "Gorev, Envanter ve Kanon Diyalog",
+    "gate":  "quest_canon_sync",
+    "status":  "QUEUED_READY",
+    "base_head":  "367c7cd",
+    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+}

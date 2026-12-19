@@ -1,0 +1,9 @@
+{
+    "stage":  11,
+    "phase":  "Polish",
+    "title":  "LOD, 4GB VRAM ve FPS Butcesi",
+    "gate":  "fps_budget_met",
+    "status":  "QUEUED_READY",
+    "base_head":  "367c7cd",
+    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+}

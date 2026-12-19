@@ -1,0 +1,9 @@
+{
+    "stage":  17,
+    "phase":  "CrossMedia",
+    "title":  "Oyun-Dizi Kanon Senkronu",
+    "gate":  "crossmedia_diff_0",
+    "status":  "QUEUED_READY",
+    "base_head":  "367c7cd",
+    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+}

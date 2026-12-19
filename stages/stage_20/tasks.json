@@ -1,0 +1,20 @@
+[
+    {
+        "id":  "S20-T1",
+        "title":  "Kapı doğrulama: ship_ready",
+        "owner":  "pipeline",
+        "done":  false
+    },
+    {
+        "id":  "S20-T2",
+        "title":  "Kanon ID \u0026 karar senkronu (Release)",
+        "owner":  "canon",
+        "done":  false
+    },
+    {
+        "id":  "S20-T3",
+        "title":  "Çıktı paketi \u0026 SHA-256 kaydı: Final Dagitim Dogrulamasi",
+        "owner":  "release",
+        "done":  false
+    }
+]
