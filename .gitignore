@@ -1,0 +1,8 @@
+*.glb
+*.blend
+*.mp3
+*.mp4
+renders/
+build/
+.godot/
+__pycache__/
