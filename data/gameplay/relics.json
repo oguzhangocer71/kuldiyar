@@ -1,7 +1,9 @@
 {
   "equipped": "REL_ASH_SEAL",
+  "flask_charges": 3,
+  "flask_heal": 40,
   "items": [
-    { "id": "REL_ASH_SEAL", "name": "Kul Muhru", "atk_bonus": 10, "hp_bonus": 25 },
-    { "id": "REL_CINDER_FLASK", "name": "Kor Matarasi", "heal": 35, "charges": 3 }
+    { "id": "REL_ASH_SEAL", "name": "Kul Muhru", "atk_bonus": 15, "hp_bonus": 25 },
+    { "id": "REL_CINDER_FLASK", "name": "Kor Matarasi", "atk_bonus": 5, "hp_bonus": 40 }
   ]
 }

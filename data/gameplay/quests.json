@@ -3,10 +3,19 @@
   "quests": [
     {
       "id": "Q_KUL_01",
-      "title": "Kul'un ilk kivilcimi",
-      "objective": "Egitim bolgesindeki kor bekciyi alt et ve kontrol noktasini kaydet.",
+      "title": "Kulun ilk kivilcimi",
+      "zone": "zone_ash_gate",
+      "objective": "Kor bekciyi alt et ve kontrol noktasini kaydet.",
       "target_kills": 1,
       "reward_relic": "REL_ASH_SEAL"
+    },
+    {
+      "id": "Q_KUL_02",
+      "title": "Kirik Sinir",
+      "zone": "zone_cinder_ruins",
+      "objective": "Ikinci bolgeye gec ve kodeks kaydini muhurle.",
+      "target_kills": 2,
+      "reward_relic": "REL_CINDER_FLASK"
     }
   ]
 }
