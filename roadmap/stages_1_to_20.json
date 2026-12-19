@@ -1,0 +1,127 @@
+{
+    "project":  "KULDIYAR",
+    "total_stages":  20,
+    "current_stage":  6,
+    "stages":  [
+                   {
+                       "phase":  "Canon",
+                       "title":  "Arsiv ve ID Omurgasi",
+                       "gate":  "ids_schema_ok",
+                       "stage":  1
+                   },
+                   {
+                       "phase":  "Canon",
+                       "title":  "Kilitli Kararlar (5/5)",
+                       "gate":  "decisions_locked",
+                       "stage":  2
+                   },
+                   {
+                       "phase":  "Canon",
+                       "title":  "50 Karakter ve 80 Bestiary",
+                       "gate":  "roster_complete",
+                       "stage":  3
+                   },
+                   {
+                       "phase":  "Infra",
+                       "title":  "Git, CRLF ve Rollback Altyapisi",
+                       "gate":  "rollback_verified",
+                       "stage":  4
+                   },
+                   {
+                       "phase":  "Infra",
+                       "title":  "CI Kapilari ve Dogrulayicilar",
+                       "gate":  "ci_green",
+                       "stage":  5
+                   },
+                   {
+                       "phase":  "Pilot",
+                       "title":  "Karcin GLB ve Godot 4 Test",
+                       "gate":  "pilot_approved",
+                       "stage":  6
+                   },
+                   {
+                       "phase":  "Vertical",
+                       "title":  "Sahne Agaci ve Kamera Kilidi",
+                       "gate":  "scene_tree_locked",
+                       "stage":  7
+                   },
+                   {
+                       "phase":  "Vertical",
+                       "title":  "Hareket, Saldiri ve Durum Makinesi",
+                       "gate":  "combat_feel_ok",
+                       "stage":  8
+                   },
+                   {
+                       "phase":  "Vertical",
+                       "title":  "Canhisar Hub ve Bolge Gecisleri",
+                       "gate":  "hub_streaming_ok",
+                       "stage":  9
+                   },
+                   {
+                       "phase":  "Vertical",
+                       "title":  "Gorev, Envanter ve Kanon Diyalog",
+                       "gate":  "quest_canon_sync",
+                       "stage":  10
+                   },
+                   {
+                       "phase":  "Polish",
+                       "title":  "LOD, 4GB VRAM ve FPS Butcesi",
+                       "gate":  "fps_budget_met",
+                       "stage":  11
+                   },
+                   {
+                       "phase":  "Polish",
+                       "title":  "Kayit/Yukleme ve Duman Testleri",
+                       "gate":  "save_smoke_ok",
+                       "stage":  12
+                   },
+                   {
+                       "phase":  "Series",
+                       "title":  "4x12 Sezon Incilleri",
+                       "gate":  "bibles_locked",
+                       "stage":  13
+                   },
+                   {
+                       "phase":  "Series",
+                       "title":  "48 Bolum Senaryo ve Sahne Listesi",
+                       "gate":  "scripts_48_ok",
+                       "stage":  14
+                   },
+                   {
+                       "phase":  "PreFilm",
+                       "title":  "On-Film Animatik ve Storyboard",
+                       "gate":  "animatics_ok",
+                       "stage":  15
+                   },
+                   {
+                       "phase":  "AudioLoc",
+                       "title":  "Ses Tasarimi ve Yerellestirme",
+                       "gate":  "audio_loc_ok",
+                       "stage":  16
+                   },
+                   {
+                       "phase":  "CrossMedia",
+                       "title":  "Oyun-Dizi Kanon Senkronu",
+                       "gate":  "crossmedia_diff_0",
+                       "stage":  17
+                   },
+                   {
+                       "phase":  "Release",
+                       "title":  "Fragman, Ozet ve Paket Hazirligi",
+                       "gate":  "press_kit_ok",
+                       "stage":  18
+                   },
+                   {
+                       "phase":  "Release",
+                       "title":  "SHA-256 Surum Muhuru ve Arsiv",
+                       "gate":  "checksums_sealed",
+                       "stage":  19
+                   },
+                   {
+                       "phase":  "Release",
+                       "title":  "Final Dagitim Dogrulamasi",
+                       "gate":  "ship_ready",
+                       "stage":  20
+                   }
+               ]
+}
