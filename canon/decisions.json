@@ -1,1 +1,26 @@
-{"lock_version":"0.2.0","status":"LOCKED_STAGE6_PILOT","decisions":{"ULU_BUGU":{"value":"GEYIK","locked":true},"C40_IDENTITY":{"value":"SINGLE_WITH_HIDDEN_PAST","locked":true},"KOZCUK_PROFILE":{"value":"FIXED_RECORD","locked":true},"TOGAN_YASIN_AGE":{"value":"UPDATE_TEXT_NOTE","locked":true},"DUMANKAR_HUB":{"value":"CHANHISAR","locked":true}}}
+{
+    "lock_version":  "0.2.0",
+    "status":  "LOCKED_STAGE6_PILOT",
+    "decisions":  {
+                      "ULU_BUGU":  {
+                                       "value":  "GEYIK",
+                                       "locked":  true
+                                   },
+                      "C40_IDENTITY":  {
+                                           "value":  "SINGLE_WITH_HIDDEN_PAST",
+                                           "locked":  true
+                                       },
+                      "KOZCUK_PROFILE":  {
+                                             "value":  "FIXED_RECORD",
+                                             "locked":  true
+                                         },
+                      "TOGAN_YASIN_AGE":  {
+                                              "value":  "UPDATE_TEXT_NOTE",
+                                              "locked":  true
+                                          },
+                      "DUMANKAR_HUB":  {
+                                           "value":  "CHANHISAR",
+                                           "locked":  true
+                                       }
+                  }
+}

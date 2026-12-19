@@ -1,1 +1,20 @@
-{"schema_version":"1.0.0","stage":6,"character_id":"CHAR_001","character_name":"Karçın","source_commit":"<git-sha>","artifact":{"filename":"karcin_vertical_slice_v1.glb","sha256":"<sha256-hex>"},"gates":{"canon_locked":true,"mesh_clean":false,"cloth_knee_clipping_free":false,"facial_expressions_3x":false,"lighting_and_fps_passed":false,"rollback_verified":false},"status":"HOLD"}
+{
+    "schema_version":  "1.0.0",
+    "stage":  6,
+    "character_id":  "CHAR_001",
+    "character_name":  "Karçın",
+    "source_commit":  "fee5322",
+    "artifact":  {
+                     "filename":  "karcin_vertical_slice_v1.glb",
+                     "sha256":  "\u003csha256-hex\u003e"
+                 },
+    "gates":  {
+                  "canon_locked":  true,
+                  "mesh_clean":  false,
+                  "cloth_knee_clipping_free":  false,
+                  "facial_expressions_3x":  false,
+                  "lighting_and_fps_passed":  false,
+                  "rollback_verified":  true
+              },
+    "status":  "HOLD"
+}
