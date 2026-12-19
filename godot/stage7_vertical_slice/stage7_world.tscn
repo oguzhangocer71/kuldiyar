@@ -1,11 +1,14 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene load_steps=9 format=3]
 
+[ext_resource type="Script" path="res://godot/stage7_vertical_slice/main_loop.gd" id="0_main"]
 [ext_resource type="Script" path="res://godot/stage7_vertical_slice/player_controller.gd" id="1_plr"]
 [ext_resource type="Script" path="res://godot/stage7_vertical_slice/state_machine.gd" id="2_sm"]
 [ext_resource type="Script" path="res://godot/stage7_vertical_slice/dash_state.gd" id="3_dash"]
 [ext_resource type="Script" path="res://godot/stage7_vertical_slice/attack_state.gd" id="4_atk"]
 [ext_resource type="Script" path="res://godot/stage7_vertical_slice/stages_09_20/stage_09_enemy_ai_health.gd" id="5_enemy"]
 [ext_resource type="Script" path="res://godot/stage7_vertical_slice/stages_09_20/stage_15_world_streaming_zone.gd" id="6_zone"]
+[ext_resource type="Script" path="res://godot/stage7_vertical_slice/hud_overlay.gd" id="7_hud"]
+[ext_resource type="Shader" path="res://godot/stage7_vertical_slice/hit_flash.gdshader" id="8_sh"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_plr"]
 radius = 0.45
@@ -19,8 +22,13 @@ height = 1.9
 size = Vector3(8.0, 4.0, 8.0)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_hitflash"]
+shader = ExtResource("8_sh")
 
 [node name="Stage7VerticalSlice" type="Node3D"]
+script = ExtResource("0_main")
+
+[node name="HudOverlay" type="CanvasLayer" parent="."]
+script = ExtResource("7_hud")
 
 [node name="PlayerRig" type="CharacterBody3D" parent="."]
 script = ExtResource("1_plr")

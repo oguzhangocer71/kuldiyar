@@ -1,27 +1,34 @@
 extends SceneTree
 
 func _initialize() -> void:
-`tvar scene := load("res://godot/stage7_vertical_slice/stage7_world.tscn")
-`tif scene == null:
-`t`tpush_error("stage7_world.tscn yuklenemedi")
-`t`tquit(1)
-`t`treturn
-`tvar inst := scene.instantiate()
-`tget_root().add_child(inst)
-`tvar stages_ok := true
-`tfor i in range(9, 21):
-`t`tvar matches := DirAccess.get_files_at("res://godot/stage7_vertical_slice/stages_09_20")
-`t`tvar prefix := "stage_%02d_" % i
-`t`tvar found := false
-`t`tfor f in matches:
-`t`t`tif String(f).begins_with(prefix) and String(f).ends_with(".gd"):
-`t`t`t`tfound = true
-`t`t`t`tvar scr := load("res://godot/stage7_vertical_slice/stages_09_20/%s" % f)
-`t`t`t`tif scr == null:
-`t`t`t`t`tpush_error("Eksik/bozuk script: %s" % f)
-`t`t`t`t`tstages_ok = false
-`t`tif not found:
-`t`t`tpush_error("Stage %02d scripti bulunamadi" % i)
-`t`t`tstages_ok = false
-`tprint("PLAYTEST_CHECK:", "OK" if stages_ok else "FAIL")
-`tquit(0 if stages_ok else 1)
+var scene := load("res://godot/stage7_vertical_slice/stage7_world.tscn")
+if scene == null:
+push_error("SMOKE FAIL: stage7_world.tscn could not be loaded")
+quit(1)
+return
+var root := scene.instantiate()
+if root == null:
+push_error("SMOKE FAIL: instantiate returned null")
+quit(1)
+return
+var required_scripts := [
+"res://godot/stage7_vertical_slice/stages_09_20/stage_09_enemy_ai_health.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_10_hitstop_feedback.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_11_lock_on_camera.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_12_inventory_relics.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_13_dialogue_lore_codex.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_14_quest_tracker.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_15_world_streaming_zone.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_16_save_load_system.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_17_audio_sfx_bus.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_18_vfx_shader_hooks.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_19_combat_balancing.gd",
+"res://godot/stage7_vertical_slice/stages_09_20/stage_20_release_packager.gd"
+]
+for p in required_scripts:
+if load(p) == null:
+push_error("SMOKE FAIL: missing script " + p)
+quit(1)
+return
+print("SMOKE OK: stage7_world.tscn + stages_09_20 verified")
+quit(0)
