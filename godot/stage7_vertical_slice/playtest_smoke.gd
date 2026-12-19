@@ -30,5 +30,6 @@ if load(p) == null:
 push_error("SMOKE FAIL: missing script " + p)
 quit(1)
 return
+root.free()
 print("SMOKE OK: stage7_world.tscn + stages_09_20 verified")
 quit(0)
