@@ -1,13 +1,17 @@
 {
-    "timestamp_utc":  "2026-12-19T03:07:12.0973773Z",
+    "timestamp_utc":  "2026-12-19T03:08:18.2009910Z",
     "target_vram_gb":  4,
     "target_ram_gb":  16,
     "detected_gpu":  "NVIDIA GeForce GTX 1050 Ti",
-    "detected_vram_gb":  4,
-    "free_ram_gb":  7.76,
+    "free_ram_gb":  7.67,
     "render_method":  "mobile",
     "frame_budget_ms":  16.67,
     "target_fps":  60,
     "series_track":  "DISABLED",
-    "stage6_gate":  "APPROVED (open_gates=0/6)"
+    "stage6_gate":  "APPROVED (open_gates=0/6)",
+    "release_assets":  [
+                           "RELEASE_NOTES_v1.1.0-rpg.md",
+                           "FINAL_AUDIT_SHA256.txt"
+                       ],
+    "build_output_dir":  "builds/windows_x86_64_v1.1.0-rpg"
 }

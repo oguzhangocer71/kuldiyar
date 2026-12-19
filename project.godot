@@ -5,13 +5,13 @@ config/name="Kuldiyar"
 run/main_scene="res://godot/stage7_vertical_slice/stage7_world.tscn"
 
 [input]
-move_forward={"deadzone":0.5,"events":[]}
-move_back={"deadzone":0.5,"events":[]}
-move_left={"deadzone":0.5,"events":[]}
-move_right={"deadzone":0.5,"events":[]}
-dash={"deadzone":0.5,"events":[]}
-attack={"deadzone":0.5,"events":[]}
-lock_on={"deadzone":0.5,"events":[]}
+move_forward={"deadzone":0.5,"events":[{"@path":"res://input","physical_keycode":87}]}
+move_back={"deadzone":0.5,"events":[{"@path":"res://input","physical_keycode":83}]}
+move_left={"deadzone":0.5,"events":[{"@path":"res://input","physical_keycode":65}]}
+move_right={"deadzone":0.5,"events":[{"@path":"res://input","physical_keycode":68}]}
+dash={"deadzone":0.5,"events":[{"@path":"res://input","physical_keycode":4194325}]}
+attack={"deadzone":0.5,"events":[{"@path":"res://input","mouse_button_index":1}]}
+lock_on={"deadzone":0.5,"events":[{"@path":"res://input","physical_keycode":4194306}]}
 
 [rendering]
 renderer/rendering_method="mobile"
