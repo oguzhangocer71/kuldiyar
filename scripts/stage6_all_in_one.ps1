@@ -1,28 +1,3 @@
-function Count-LockedDecisions($node) {
-    if ($null -eq $node) { return 0 }
-    if ($node -is [System.Collections.IDictionary]) {
-        $sum = 0
-        if ($node.Contains("locked") -and [bool]$node["locked"]) { $sum++ }
-        foreach ($v in $node.Values) { $sum += (Count-LockedDecisions $v) }
-        return $sum
-    }
-    if ($node -is [System.Collections.IEnumerable] -and -not ($node -is [string])) {
-        $sum = 0
-        foreach ($item in $node) { $sum += (Count-LockedDecisions $item) }
-        return $sum
-    }
-    if ($node.PSObject) {
-        $sum = 0
-        $props = $node.PSObject.Properties
-        $hasLock = ($props.Name -contains "locked") -and [bool]$node.locked
-        if ($hasLock) { $sum++ }
-        foreach ($p in $props) {
-            if ($p.Name -ne "locked") { $sum += (Count-LockedDecisions $p.Value) }
-        }
-        return $sum
-    }
-    return 0
-}
 [CmdletBinding()]
 param(
     [string]$GlbPath = "",
@@ -35,8 +10,19 @@ param(
 $ErrorActionPreference = "Stop"
 $root = (Get-Location).Path
 
+function Count-LockedDecisions {
+    $decFile = Join-Path $root "canon\decisions.json"
+    if (-not (Test-Path -LiteralPath $decFile)) { return 0 }
+    if (Get-Command python -ErrorAction SilentlyContinue) {
+        $pyCode = "import json,sys; d=json.load(open(sys.argv[1],encoding='utf-8')); c=lambda x:(1 if isinstance(x,dict) and x.get('locked') is True else 0)+(sum(c(v) for v in x.values()) if isinstance(x,dict) else sum(c(i) for i in x) if isinstance(x,list) else 0); print(c(d))"
+        $out = & python -c $pyCode $decFile 2>$null
+        if ($LASTEXITCODE -eq 0 -and ($out -match "^[0-9]+$")) { return [int]$out }
+    }
+    return 0
+}
+
 Write-Host "=== 1. DOSYA VE BETIK KONTROLU ===" -ForegroundColor Cyan
-$req = @("canon\ids.json","canon\decisions.json","assets\pilot\manifest.json","scripts\verify_stage6.ps1","scripts\approve_stage6.ps1","scripts\rollback_stage6.ps1","godot\stage6_test.gd","godot\README.md")
+$req = @("canon\ids.json","canon\decisions.json","assets\pilot\manifest.json","scripts\verify_stage6.ps1","scripts\approve_stage6.ps1","scripts\rollback_stage6.ps1","godot\stage6_test.gd","godot\README.md",".github\workflows\stage6.yml")
 foreach ($r in $req) { Write-Host (("{0} : {1}" -f $(if(Test-Path (Join-Path $root $r)){"OK"}else{"MISS"}), $r)) }
 
 Write-Host "=== 2. GODOT TAB & LOG KONTROLU ===" -ForegroundColor Cyan
@@ -48,10 +34,8 @@ Write-Host ("Satir={0} | TabVar={1} | BoslukGirinti={2} | EXPR={3} | FPS={4}" -f
 
 Write-Host "=== 3. KANON, KARAR VE KAPI OZETI ===" -ForegroundColor Cyan
 $ids = Get-Content (Join-Path $root "canon\ids.json") -Raw -Encoding UTF8 | ConvertFrom-Json
-$dec = Get-Content (Join-Path $root "canon\decisions.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 $man = Get-Content (Join-Path $root "assets\pilot\manifest.json") -Raw -Encoding UTF8 | ConvertFrom-Json
-$decItems = if ($dec -is [System.Collections.IDictionary]) { $dec.Values } elseif ($dec.PSObject.Properties.Name -contains "decisions") { @($dec.decisions) } else { @($dec.PSObject.Properties | ForEach-Object { $_.Value }) }
-$locked = Count-LockedDecisions $dec
+$locked = Count-LockedDecisions
 $gates = @($man.gates.PSObject.Properties)
 $open = @($gates | Where-Object { -not [bool]$_.Value }).Count
 $gates | Select-Object @{N="Gate";E={$_.Name}}, @{N="Passed";E={[bool]$_.Value}} | Format-Table -AutoSize

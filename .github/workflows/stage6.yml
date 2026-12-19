@@ -1,0 +1,21 @@
+name: Stage6 CI
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check canon and pilot gate
+        run: |
+          python scripts/check_canon.py
+          python scripts/check_pilot_gate.py
+      - name: Check Godot stage6 script tabs and markers
+        run: |
+          python -c "from pathlib import Path; s=Path(\"godot/stage6_test.gd\").read_text(encoding=\"utf-8\"); assert \"\\t\" in s and \"[STAGE6_EXPR]\" in s and \"[STAGE6_FPS]\" in s; assert not any(l.startswith(\" \") for l in s.splitlines())"
