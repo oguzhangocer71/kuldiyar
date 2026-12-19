@@ -27,10 +27,12 @@ func _ready() -> void:
 func _exit_tree() -> void:
 	for sys in [save_sys, hitstop_sys, vfx_sys]:
 		if is_instance_valid(sys):
-			if sys.get_parent() == null:
-				sys.free()
-			else:
-				sys.queue_free()
+			if sys.get_parent() != null:
+				sys.get_parent().remove_child(sys)
+			sys.free()
+	save_sys = null
+	hitstop_sys = null
+	vfx_sys = null
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("attack") and enemy and enemy.has_method("apply_damage"):
@@ -39,15 +41,16 @@ func _unhandled_input(event: InputEvent) -> void:
 		save_checkpoint_now()
 
 func save_checkpoint_now() -> void:
-	if player == null:
+	if player == null or not is_instance_valid(save_sys):
 		return
 	save_sys.save_checkpoint({"x": player.global_position.x, "y": player.global_position.y, "z": player.global_position.z, "hp": enemy.hp if enemy and "hp" in enemy else 100.0})
 	_update_hud("CHECKPOINT SAVED")
 
 func _on_enemy_damaged(amount: float, remaining: float) -> void:
-	hitstop_sys.trigger_hitstop(0.05, 0.2)
+	if is_instance_valid(hitstop_sys):
+		hitstop_sys.trigger_hitstop(0.05, 0.2)
 	var mesh := get_node_or_null("EnemyDummy/HitFlashMesh") as MeshInstance3D
-	if mesh and mesh.material_override is ShaderMaterial:
+	if mesh and mesh.material_override is ShaderMaterial and is_instance_valid(vfx_sys):
 		vfx_sys.set_hit_flash(mesh.material_override as ShaderMaterial, 1.0)
 	_update_hud("HIT -%.0f | ENEMY HP: %.0f" % [amount, remaining])
 
