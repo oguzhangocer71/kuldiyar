@@ -62,9 +62,9 @@ func _exit_tree() -> void:
 func _process(delta: float) -> void:
 	if not player or not enemy or enemy_hp <= 0.0:
 		return
-	var dist := player.global_position.distance_to(enemy.global_position)
+	var dist: float = player.global_position.distance_to(enemy.global_position)
 	if dist > 2.4:
-		var dir := (player.global_position - enemy.global_position).normalized()
+		var dir: Vector3 = (player.global_position - enemy.global_position).normalized()
 		enemy.global_position += dir * min(delta * 2.2, dist - 2.2)
 	else:
 		enemy_attack_cd -= delta
