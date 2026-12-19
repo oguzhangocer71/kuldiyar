@@ -1,14 +1,10 @@
 {
-    "timestamp_utc":  "2026-12-19T03:09:57.2358075Z",
-    "target_vram_gb":  4,
-    "target_ram_gb":  16,
-    "detected_gpu":  "NVIDIA GeForce GTX 1050 Ti",
-    "free_ram_gb":  7.53,
-    "render_method":  "mobile",
-    "frame_budget_ms":  16.67,
-    "target_fps":  60,
-    "save_probe_target":  "user://kuldiyar_save.cfg",
-    "export_target_dir":  "builds/windows_x86_64_v1.1.0-rpg",
-    "series_track":  "DISABLED",
-    "stage6_gate":  "APPROVED (open_gates=0/6)"
+  "target_fps": 60,
+  "frame_budget_ms": 16.67,
+  "vram_budget_mb": 4096,
+  "ram_budget_mb": 16384,
+  "shadow_atlas_size": 2048,
+  "directional_shadow_mode": "ORTHOGONAL",
+  "msaa_3d": "DISABLED",
+  "series_pre_film_enabled": false
 }

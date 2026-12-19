@@ -1,0 +1,12 @@
+{
+  "active_quest": "Q_KUL_01",
+  "quests": [
+    {
+      "id": "Q_KUL_01",
+      "title": "Kul'un ilk kivilcimi",
+      "objective": "Egitim bolgesindeki kor bekciyi alt et ve kontrol noktasini kaydet.",
+      "target_kills": 1,
+      "reward_relic": "REL_ASH_SEAL"
+    }
+  ]
+}
