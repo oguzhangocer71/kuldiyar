@@ -2,8 +2,8 @@
     "project":  "KULDIYAR",
     "format":  "godot_action_rpg_only",
     "mode":  "autonomous_all_stages",
-    "head":  "8517ca5",
-    "generated_at":  "2026-12-19T05:51:52.4475516+03:00",
+    "head":  "2ab777e",
+    "generated_at":  "2026-12-19T05:53:36.3187841+03:00",
     "stages":  [
                    {
                        "stage":  1,
@@ -13,7 +13,7 @@
                        "status":  "AUTO_PASSED",
                        "detail":  "Canon/infra verified",
                        "artifact_sha":  "4c92da2abdb318779da75be04745b2adf0adf4cd0a9b88db0908ec28603366a5",
-                       "timestamp":  "2026-12-19T05:51:51.4555810+03:00"
+                       "timestamp":  "2026-12-19T05:53:35.5491870+03:00"
                    },
                    {
                        "stage":  2,
@@ -23,7 +23,7 @@
                        "status":  "AUTO_PASSED",
                        "detail":  "Canon/infra verified",
                        "artifact_sha":  "bf691224d7a5270ae720093ab467f0acf825c4b6f44d5d216557082ca293b83f",
-                       "timestamp":  "2026-12-19T05:51:51.5939082+03:00"
+                       "timestamp":  "2026-12-19T05:53:35.6517647+03:00"
                    },
                    {
                        "stage":  3,
@@ -33,7 +33,7 @@
                        "status":  "AUTO_PASSED",
                        "detail":  "Canon/infra verified",
                        "artifact_sha":  "50301a672193e231d8b109d643393e395078630919020c78b62d842667c393f7",
-                       "timestamp":  "2026-12-19T05:51:51.7361095+03:00"
+                       "timestamp":  "2026-12-19T05:53:35.7619488+03:00"
                    },
                    {
                        "stage":  4,
@@ -43,7 +43,7 @@
                        "status":  "AUTO_PASSED",
                        "detail":  "Canon/infra verified",
                        "artifact_sha":  "0691b6813cfff8f15ec513d366a4c060f3d053af6bba0c84073b08cd71dfc048",
-                       "timestamp":  "2026-12-19T05:51:51.8870006+03:00"
+                       "timestamp":  "2026-12-19T05:53:35.8571248+03:00"
                    },
                    {
                        "stage":  5,
@@ -53,7 +53,7 @@
                        "status":  "AUTO_PASSED",
                        "detail":  "Canon/infra verified",
                        "artifact_sha":  "321363d69dd1b479447842982c1e1cc446e2de2072be4615472fd202d09e2655",
-                       "timestamp":  "2026-12-19T05:51:52.0292846+03:00"
+                       "timestamp":  "2026-12-19T05:53:35.9522769+03:00"
                    },
                    {
                        "stage":  6,
@@ -63,7 +63,7 @@
                        "status":  "AUTO_APPROVED",
                        "detail":  "Sealed: c9b9913854a98acdeb54dacc3a6ef49ae282ff5ee889dc6abea7ae366d0a6d2a",
                        "artifact_sha":  "ca9b8a899dabef2b07c20c932bec991d7a8cbe2e9a47c5be810a1b86a1e4e489",
-                       "timestamp":  "2026-12-19T05:51:52.3172644+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.1745809+03:00"
                    },
                    {
                        "stage":  7,
@@ -73,7 +73,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_07.gd",
                        "artifact_sha":  "a16309f89dc61fcb20f6e0c7e979c8190b524b0fb4878f66e729f879732ad713",
-                       "timestamp":  "2026-12-19T05:51:52.3212780+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2107050+03:00"
                    },
                    {
                        "stage":  8,
@@ -83,7 +83,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_08.gd",
                        "artifact_sha":  "1738dd88187eb670445caba9765bb1d0f5fc923440ea7bf751c0c9e07af883c4",
-                       "timestamp":  "2026-12-19T05:51:52.3320777+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2157244+03:00"
                    },
                    {
                        "stage":  9,
@@ -93,7 +93,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_09.gd",
                        "artifact_sha":  "1f4941fbc43222949b5d6fa46b3af79e9a78a3954feaaaed401360c47fe03b05",
-                       "timestamp":  "2026-12-19T05:51:52.3371794+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2233248+03:00"
                    },
                    {
                        "stage":  10,
@@ -103,7 +103,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_10.gd",
                        "artifact_sha":  "f2384999900a1fe69fe0f7993e4b628be28501ea4ad89c3602c4eeec8b6a3795",
-                       "timestamp":  "2026-12-19T05:51:52.3371794+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2293411+03:00"
                    },
                    {
                        "stage":  11,
@@ -113,7 +113,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_11.gd",
                        "artifact_sha":  "092e35c2cc0c88affdd04e5ba271e579cbfe3dafc4470aa09357e5e7255bbcb0",
-                       "timestamp":  "2026-12-19T05:51:52.3371794+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2353582+03:00"
                    },
                    {
                        "stage":  12,
@@ -123,7 +123,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_12.gd",
                        "artifact_sha":  "59704ea50a30312bd4dcd56fa996ce26c1d8b2db0f2eb5b1b1cbc9b60a216630",
-                       "timestamp":  "2026-12-19T05:51:52.3530516+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2411941+03:00"
                    },
                    {
                        "stage":  13,
@@ -133,7 +133,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_13.gd",
                        "artifact_sha":  "83b483d6e7c30dc82ea86b81147b63226ab7d721c26bbe88e3e4bec5eb47ea48",
-                       "timestamp":  "2026-12-19T05:51:52.3530516+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2432001+03:00"
                    },
                    {
                        "stage":  14,
@@ -143,7 +143,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_14.gd",
                        "artifact_sha":  "018e318eae32d6755e4bf735f51605ad27101947920420e6dadbe0b7a1a0a722",
-                       "timestamp":  "2026-12-19T05:51:52.3688342+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2533888+03:00"
                    },
                    {
                        "stage":  15,
@@ -153,7 +153,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_15.gd",
                        "artifact_sha":  "ab18c9b097c43de64bc32c6cdbb2ce867dafd08f923b2eeeb9c4ae4091117e65",
-                       "timestamp":  "2026-12-19T05:51:52.3688342+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2543958+03:00"
                    },
                    {
                        "stage":  16,
@@ -163,7 +163,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_16.gd",
                        "artifact_sha":  "8d73a425fab774e6224894441f1299a4a266a7e6dd982e5bb668f18158ac3f82",
-                       "timestamp":  "2026-12-19T05:51:52.3688342+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2543958+03:00"
                    },
                    {
                        "stage":  17,
@@ -173,7 +173,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_17.gd",
                        "artifact_sha":  "4c044e3f7ebfdd9d4a5c7d8dc01c6b19c3ef811e4466cb410fcb3b0a3ded15d3",
-                       "timestamp":  "2026-12-19T05:51:52.3845629+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2705327+03:00"
                    },
                    {
                        "stage":  18,
@@ -183,7 +183,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_18.gd",
                        "artifact_sha":  "610f861549600b918eeb7540b35ccbf495a00c8ccd46007f574db72f2d23b098",
-                       "timestamp":  "2026-12-19T05:51:52.3955524+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2705327+03:00"
                    },
                    {
                        "stage":  19,
@@ -193,7 +193,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_19.gd",
                        "artifact_sha":  "f3c68cc5504eecfd6388898bec4f704f80342a0698d5e9bec7a4230ff5f45607",
-                       "timestamp":  "2026-12-19T05:51:52.4033410+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2850830+03:00"
                    },
                    {
                        "stage":  20,
@@ -203,7 +203,7 @@
                        "status":  "AUTO_READY",
                        "detail":  "Script synced: godot/stages/stage_20.gd",
                        "artifact_sha":  "6ecd1c0cac8717d6d5fe04d56ee66d5030aaa8e561bb1d1922ba2e98b92ab965",
-                       "timestamp":  "2026-12-19T05:51:52.4033410+03:00"
+                       "timestamp":  "2026-12-19T05:53:36.2865896+03:00"
                    }
                ]
 }
