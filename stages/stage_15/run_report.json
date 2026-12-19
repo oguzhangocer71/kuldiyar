@@ -1,0 +1,10 @@
+{
+    "stage":  15,
+    "phase":  "Polish",
+    "title":  "LOD, 4GB VRAM ve FPS Butcesi",
+    "gate":  "fps_budget_met",
+    "status":  "AUTOMATED_STUB_READY",
+    "detail":  "Godot check stub: godot/stages/stage_15.gd",
+    "artifact_sha":  "371a01c36cedb8ee8ae61512a29b1ac8afb71de32c4e96c5b07a2c4051ebee06",
+    "timestamp":  "2026-12-19T05:50:23.5496457+03:00"
+}

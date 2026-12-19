@@ -1,0 +1,10 @@
+{
+    "stage":  14,
+    "phase":  "Systems",
+    "title":  "Oyun Ici Kanon ve Kodeks Senkronu",
+    "gate":  "codex_diff_0",
+    "status":  "AUTOMATED_STUB_READY",
+    "detail":  "Godot check stub: godot/stages/stage_14.gd",
+    "artifact_sha":  "618ccaf669d1cccd027177d1ea042a02023208c75ee368fe6b28f573c3c68c5f",
+    "timestamp":  "2026-12-19T05:50:23.5391253+03:00"
+}

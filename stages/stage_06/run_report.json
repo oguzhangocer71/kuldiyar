@@ -1,0 +1,10 @@
+{
+    "stage":  6,
+    "phase":  "Pilot",
+    "title":  "Karcin GLB ve Godot 4 Test",
+    "gate":  "pilot_approved",
+    "status":  "HOLD_GATE",
+    "detail":  "Awaiting real GLB + 4 technical proofs",
+    "artifact_sha":  "bd4289e7ac5a307c894efe53f60c28bbaadd1ae44498df62063644ae8ca82329",
+    "timestamp":  "2026-12-19T05:50:23.4306603+03:00"
+}

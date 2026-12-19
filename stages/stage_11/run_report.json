@@ -1,0 +1,10 @@
+{
+    "stage":  11,
+    "phase":  "World",
+    "title":  "Acik Dunya Akisi ve Bolge Katmanlari",
+    "gate":  "world_stream_ok",
+    "status":  "AUTOMATED_STUB_READY",
+    "detail":  "Godot check stub: godot/stages/stage_11.gd",
+    "artifact_sha":  "4310061e522e0cb0e82cb8685b4010f3ae13ebd22774d27504d8ec7a7d17635e",
+    "timestamp":  "2026-12-19T05:50:23.4944702+03:00"
+}

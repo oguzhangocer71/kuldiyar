@@ -1,0 +1,10 @@
+{
+    "stage":  1,
+    "phase":  "Canon",
+    "title":  "Arsiv ve ID Omurgasi",
+    "gate":  "ids_schema_ok",
+    "status":  "PASSED",
+    "detail":  "Canon/infra verified",
+    "artifact_sha":  "92cb2764a13a6e24ec01cc2f27db04f8b69ea5ff737db8e451baa16ba61dd6ae",
+    "timestamp":  "2026-12-19T05:50:22.6917909+03:00"
+}

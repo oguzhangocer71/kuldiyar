@@ -1,0 +1,5 @@
+stage=11
+phase=World
+gate=world_stream_ok
+status=AUTOMATED_STUB_READY
+detail=Godot check stub: godot/stages/stage_11.gd

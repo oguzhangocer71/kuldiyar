@@ -1,0 +1,5 @@
+stage=6
+phase=Pilot
+gate=pilot_approved
+status=HOLD_GATE
+detail=Awaiting real GLB + 4 technical proofs

@@ -1,0 +1,208 @@
+{
+    "project":  "KULDIYAR",
+    "format":  "godot_action_rpg_only",
+    "head":  "905ceba",
+    "generated_at":  "2026-12-19T05:50:23.6546045+03:00",
+    "stages":  [
+                   {
+                       "stage":  1,
+                       "phase":  "Canon",
+                       "title":  "Arsiv ve ID Omurgasi",
+                       "gate":  "ids_schema_ok",
+                       "status":  "PASSED",
+                       "detail":  "Canon/infra verified",
+                       "artifact_sha":  "92cb2764a13a6e24ec01cc2f27db04f8b69ea5ff737db8e451baa16ba61dd6ae",
+                       "timestamp":  "2026-12-19T05:50:22.6917909+03:00"
+                   },
+                   {
+                       "stage":  2,
+                       "phase":  "Canon",
+                       "title":  "Kilitli Kararlar (5/5)",
+                       "gate":  "decisions_locked",
+                       "status":  "PASSED",
+                       "detail":  "Canon/infra verified",
+                       "artifact_sha":  "7d1151493ea38a3d8aa5b089908363b540b4ad7f9f3b00522d24de1d67affd96",
+                       "timestamp":  "2026-12-19T05:50:22.8279670+03:00"
+                   },
+                   {
+                       "stage":  3,
+                       "phase":  "Canon",
+                       "title":  "50 Karakter ve 80 Bestiary",
+                       "gate":  "roster_complete",
+                       "status":  "PASSED",
+                       "detail":  "Canon/infra verified",
+                       "artifact_sha":  "44fb0d34c751ad78d1d2997297bac4a24990b29c7f183d3225513f14b6e3402f",
+                       "timestamp":  "2026-12-19T05:50:22.9549034+03:00"
+                   },
+                   {
+                       "stage":  4,
+                       "phase":  "Infra",
+                       "title":  "Git, CRLF ve Rollback Altyapisi",
+                       "gate":  "rollback_verified",
+                       "status":  "PASSED",
+                       "detail":  "Canon/infra verified",
+                       "artifact_sha":  "28e1707b4f6a4fd34e6f5eb40be74c6f06fe9a0687d37e610ac4e910f4c5d23f",
+                       "timestamp":  "2026-12-19T05:50:23.0661866+03:00"
+                   },
+                   {
+                       "stage":  5,
+                       "phase":  "Infra",
+                       "title":  "CI Kapilari ve Dogrulayicilar",
+                       "gate":  "ci_green",
+                       "status":  "PASSED",
+                       "detail":  "Canon/infra verified",
+                       "artifact_sha":  "8c853f7bb0b18919bd20542321e2c27a42e0b214216e4d791d6f1b797d2fa731",
+                       "timestamp":  "2026-12-19T05:50:23.2070153+03:00"
+                   },
+                   {
+                       "stage":  6,
+                       "phase":  "Pilot",
+                       "title":  "Karcin GLB ve Godot 4 Test",
+                       "gate":  "pilot_approved",
+                       "status":  "HOLD_GATE",
+                       "detail":  "Awaiting real GLB + 4 technical proofs",
+                       "artifact_sha":  "bd4289e7ac5a307c894efe53f60c28bbaadd1ae44498df62063644ae8ca82329",
+                       "timestamp":  "2026-12-19T05:50:23.4306603+03:00"
+                   },
+                   {
+                       "stage":  7,
+                       "phase":  "Vertical",
+                       "title":  "Sahne Agaci ve Kamera Kilidi",
+                       "gate":  "scene_tree_locked",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_07.gd",
+                       "artifact_sha":  "5ea5676319fc08435823feedd8ec115c2aceed1a968794db461ec263dc529336",
+                       "timestamp":  "2026-12-19T05:50:23.4518473+03:00"
+                   },
+                   {
+                       "stage":  8,
+                       "phase":  "Vertical",
+                       "title":  "Hareket, Saldiri ve Durum Makinesi",
+                       "gate":  "combat_feel_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_08.gd",
+                       "artifact_sha":  "19b0dc13cd43122e8559f4596e98ccc1516a10c8691d25618f0b86b71ad39044",
+                       "timestamp":  "2026-12-19T05:50:23.4626989+03:00"
+                   },
+                   {
+                       "stage":  9,
+                       "phase":  "Vertical",
+                       "title":  "Canhisar Hub ve Bolge Gecisleri",
+                       "gate":  "hub_streaming_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_09.gd",
+                       "artifact_sha":  "a353b20c2ffc8b3f31b84950c873cd8619c75f971637fd6206cebe87c5e563c9",
+                       "timestamp":  "2026-12-19T05:50:23.4626989+03:00"
+                   },
+                   {
+                       "stage":  10,
+                       "phase":  "Vertical",
+                       "title":  "Gorev, Envanter ve Kanon Diyalog",
+                       "gate":  "quest_canon_sync",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_10.gd",
+                       "artifact_sha":  "26b9e2f24206f90e59cd67441758728c4509fdb33abe93f24dc65e0d1b781a8d",
+                       "timestamp":  "2026-12-19T05:50:23.4786725+03:00"
+                   },
+                   {
+                       "stage":  11,
+                       "phase":  "World",
+                       "title":  "Acik Dunya Akisi ve Bolge Katmanlari",
+                       "gate":  "world_stream_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_11.gd",
+                       "artifact_sha":  "4310061e522e0cb0e82cb8685b4010f3ae13ebd22774d27504d8ec7a7d17635e",
+                       "timestamp":  "2026-12-19T05:50:23.4944702+03:00"
+                   },
+                   {
+                       "stage":  12,
+                       "phase":  "World",
+                       "title":  "Bestiary AI, Patron ve Etki Alani",
+                       "gate":  "ai_encounters_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_12.gd",
+                       "artifact_sha":  "5141a041e37b57fe9d269b7a856a960964b6e8bbc5db826dbb201251fbceb777",
+                       "timestamp":  "2026-12-19T05:50:23.5104467+03:00"
+                   },
+                   {
+                       "stage":  13,
+                       "phase":  "Systems",
+                       "title":  "Ekonomi, Uretim ve Esya Baglamasi",
+                       "gate":  "economy_sync_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_13.gd",
+                       "artifact_sha":  "ff1973d094f1d1d6f1d6e551622a508a3ff3129bc370bcc6dde71617514662d7",
+                       "timestamp":  "2026-12-19T05:50:23.5264179+03:00"
+                   },
+                   {
+                       "stage":  14,
+                       "phase":  "Systems",
+                       "title":  "Oyun Ici Kanon ve Kodeks Senkronu",
+                       "gate":  "codex_diff_0",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_14.gd",
+                       "artifact_sha":  "618ccaf669d1cccd027177d1ea042a02023208c75ee368fe6b28f573c3c68c5f",
+                       "timestamp":  "2026-12-19T05:50:23.5391253+03:00"
+                   },
+                   {
+                       "stage":  15,
+                       "phase":  "Polish",
+                       "title":  "LOD, 4GB VRAM ve FPS Butcesi",
+                       "gate":  "fps_budget_met",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_15.gd",
+                       "artifact_sha":  "371a01c36cedb8ee8ae61512a29b1ac8afb71de32c4e96c5b07a2c4051ebee06",
+                       "timestamp":  "2026-12-19T05:50:23.5496457+03:00"
+                   },
+                   {
+                       "stage":  16,
+                       "phase":  "Polish",
+                       "title":  "Kayit/Yukleme ve Duman Testleri",
+                       "gate":  "save_smoke_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_16.gd",
+                       "artifact_sha":  "dde98e0543d4b999c8445f18540cf4286cedf6a4c809f8bdbadfa61d9c96965f",
+                       "timestamp":  "2026-12-19T05:50:23.5586020+03:00"
+                   },
+                   {
+                       "stage":  17,
+                       "phase":  "AudioLoc",
+                       "title":  "Ses Tasarimi ve Yerellestirme",
+                       "gate":  "audio_loc_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_17.gd",
+                       "artifact_sha":  "9577729f590295019be8ab72fb9c3d9ba3941c4b05d5b01c353f22781b84dbc9",
+                       "timestamp":  "2026-12-19T05:50:23.5744230+03:00"
+                   },
+                   {
+                       "stage":  18,
+                       "phase":  "Release",
+                       "title":  "Oyun Paketi, Yama ve Basın Kiti",
+                       "gate":  "build_pkg_ok",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_18.gd",
+                       "artifact_sha":  "3e36eb7898ce9c34e6da939865e6b6291dbe396a7332145537dd45ffdd49331f",
+                       "timestamp":  "2026-12-19T05:50:23.5844901+03:00"
+                   },
+                   {
+                       "stage":  19,
+                       "phase":  "Release",
+                       "title":  "SHA-256 Surum Muhuru ve Arsiv",
+                       "gate":  "checksums_sealed",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_19.gd",
+                       "artifact_sha":  "00151343cd1eef04c847e2730325aaf8bb95bbd80ec4aab02ce3bbb1591d35a8",
+                       "timestamp":  "2026-12-19T05:50:23.5969250+03:00"
+                   },
+                   {
+                       "stage":  20,
+                       "phase":  "Release",
+                       "title":  "Final Dagitim Dogrulamasi",
+                       "gate":  "ship_ready",
+                       "status":  "AUTOMATED_STUB_READY",
+                       "detail":  "Godot check stub: godot/stages/stage_20.gd",
+                       "artifact_sha":  "979a1c9a6d8f865c925742dffd19dd8023c839f3ef34a9b10e5e80e1d182f306",
+                       "timestamp":  "2026-12-19T05:50:23.6105224+03:00"
+                   }
+               ]
+}

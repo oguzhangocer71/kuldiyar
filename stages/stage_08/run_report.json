@@ -1,0 +1,10 @@
+{
+    "stage":  8,
+    "phase":  "Vertical",
+    "title":  "Hareket, Saldiri ve Durum Makinesi",
+    "gate":  "combat_feel_ok",
+    "status":  "AUTOMATED_STUB_READY",
+    "detail":  "Godot check stub: godot/stages/stage_08.gd",
+    "artifact_sha":  "19b0dc13cd43122e8559f4596e98ccc1516a10c8691d25618f0b86b71ad39044",
+    "timestamp":  "2026-12-19T05:50:23.4626989+03:00"
+}

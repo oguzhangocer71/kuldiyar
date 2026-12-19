@@ -1,0 +1,5 @@
+stage=8
+phase=Vertical
+gate=combat_feel_ok
+status=AUTOMATED_STUB_READY
+detail=Godot check stub: godot/stages/stage_08.gd

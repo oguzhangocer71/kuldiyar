@@ -1,0 +1,5 @@
+stage=15
+phase=Polish
+gate=fps_budget_met
+status=AUTOMATED_STUB_READY
+detail=Godot check stub: godot/stages/stage_15.gd

@@ -1,0 +1,10 @@
+{
+    "stage":  2,
+    "phase":  "Canon",
+    "title":  "Kilitli Kararlar (5/5)",
+    "gate":  "decisions_locked",
+    "status":  "PASSED",
+    "detail":  "Canon/infra verified",
+    "artifact_sha":  "7d1151493ea38a3d8aa5b089908363b540b4ad7f9f3b00522d24de1d67affd96",
+    "timestamp":  "2026-12-19T05:50:22.8279670+03:00"
+}

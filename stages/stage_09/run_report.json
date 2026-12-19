@@ -1,0 +1,10 @@
+{
+    "stage":  9,
+    "phase":  "Vertical",
+    "title":  "Canhisar Hub ve Bolge Gecisleri",
+    "gate":  "hub_streaming_ok",
+    "status":  "AUTOMATED_STUB_READY",
+    "detail":  "Godot check stub: godot/stages/stage_09.gd",
+    "artifact_sha":  "a353b20c2ffc8b3f31b84950c873cd8619c75f971637fd6206cebe87c5e563c9",
+    "timestamp":  "2026-12-19T05:50:23.4626989+03:00"
+}

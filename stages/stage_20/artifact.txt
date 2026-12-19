@@ -1,0 +1,5 @@
+stage=20
+phase=Release
+gate=ship_ready
+status=AUTOMATED_STUB_READY
+detail=Godot check stub: godot/stages/stage_20.gd

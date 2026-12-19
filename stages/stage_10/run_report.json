@@ -1,0 +1,10 @@
+{
+    "stage":  10,
+    "phase":  "Vertical",
+    "title":  "Gorev, Envanter ve Kanon Diyalog",
+    "gate":  "quest_canon_sync",
+    "status":  "AUTOMATED_STUB_READY",
+    "detail":  "Godot check stub: godot/stages/stage_10.gd",
+    "artifact_sha":  "26b9e2f24206f90e59cd67441758728c4509fdb33abe93f24dc65e0d1b781a8d",
+    "timestamp":  "2026-12-19T05:50:23.4786725+03:00"
+}

@@ -1,0 +1,10 @@
+{
+    "stage":  7,
+    "phase":  "Vertical",
+    "title":  "Sahne Agaci ve Kamera Kilidi",
+    "gate":  "scene_tree_locked",
+    "status":  "AUTOMATED_STUB_READY",
+    "detail":  "Godot check stub: godot/stages/stage_07.gd",
+    "artifact_sha":  "5ea5676319fc08435823feedd8ec115c2aceed1a968794db461ec263dc529336",
+    "timestamp":  "2026-12-19T05:50:23.4518473+03:00"
+}
