@@ -1,9 +1,9 @@
 {
     "stage":  13,
-    "phase":  "Series",
-    "title":  "4x12 Sezon Incilleri",
-    "gate":  "bibles_locked",
+    "phase":  "Systems",
+    "title":  "Ekonomi, Uretim ve Esya Baglamasi",
+    "gate":  "economy_sync_ok",
     "status":  "QUEUED_READY",
-    "base_head":  "367c7cd",
-    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+    "base_head":  "f5efa2f",
+    "generated_at":  "2026-12-19T05:48:41.0809185+03:00"
 }

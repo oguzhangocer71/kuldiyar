@@ -1,5 +1,6 @@
 {
     "project":  "KULDIYAR",
+    "format":  "godot_action_rpg_only",
     "total_stages":  20,
     "current_stage":  6,
     "stages":  [
@@ -64,51 +65,51 @@
                        "stage":  10
                    },
                    {
+                       "phase":  "World",
+                       "title":  "Acik Dunya Akisi ve Bolge Katmanlari",
+                       "gate":  "world_stream_ok",
+                       "stage":  11
+                   },
+                   {
+                       "phase":  "World",
+                       "title":  "Bestiary AI, Patron ve Etki Alani",
+                       "gate":  "ai_encounters_ok",
+                       "stage":  12
+                   },
+                   {
+                       "phase":  "Systems",
+                       "title":  "Ekonomi, Uretim ve Esya Baglamasi",
+                       "gate":  "economy_sync_ok",
+                       "stage":  13
+                   },
+                   {
+                       "phase":  "Systems",
+                       "title":  "Oyun Ici Kanon ve Kodeks Senkronu",
+                       "gate":  "codex_diff_0",
+                       "stage":  14
+                   },
+                   {
                        "phase":  "Polish",
                        "title":  "LOD, 4GB VRAM ve FPS Butcesi",
                        "gate":  "fps_budget_met",
-                       "stage":  11
+                       "stage":  15
                    },
                    {
                        "phase":  "Polish",
                        "title":  "Kayit/Yukleme ve Duman Testleri",
                        "gate":  "save_smoke_ok",
-                       "stage":  12
-                   },
-                   {
-                       "phase":  "Series",
-                       "title":  "4x12 Sezon Incilleri",
-                       "gate":  "bibles_locked",
-                       "stage":  13
-                   },
-                   {
-                       "phase":  "Series",
-                       "title":  "48 Bolum Senaryo ve Sahne Listesi",
-                       "gate":  "scripts_48_ok",
-                       "stage":  14
-                   },
-                   {
-                       "phase":  "PreFilm",
-                       "title":  "On-Film Animatik ve Storyboard",
-                       "gate":  "animatics_ok",
-                       "stage":  15
+                       "stage":  16
                    },
                    {
                        "phase":  "AudioLoc",
                        "title":  "Ses Tasarimi ve Yerellestirme",
                        "gate":  "audio_loc_ok",
-                       "stage":  16
-                   },
-                   {
-                       "phase":  "CrossMedia",
-                       "title":  "Oyun-Dizi Kanon Senkronu",
-                       "gate":  "crossmedia_diff_0",
                        "stage":  17
                    },
                    {
                        "phase":  "Release",
-                       "title":  "Fragman, Ozet ve Paket Hazirligi",
-                       "gate":  "press_kit_ok",
+                       "title":  "Oyun Paketi, Yama ve Basın Kiti",
+                       "gate":  "build_pkg_ok",
                        "stage":  18
                    },
                    {

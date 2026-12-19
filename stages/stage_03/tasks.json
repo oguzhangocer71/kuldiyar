@@ -2,7 +2,7 @@
     {
         "id":  "S03-T1",
         "title":  "Kapı doğrulama: roster_complete",
-        "owner":  "pipeline",
+        "owner":  "godot",
         "done":  true
     },
     {
@@ -13,7 +13,7 @@
     },
     {
         "id":  "S03-T3",
-        "title":  "Çıktı paketi \u0026 SHA-256 kaydı: 50 Karakter ve 80 Bestiary",
+        "title":  "Build/SHA-256 kaydı: 50 Karakter ve 80 Bestiary",
         "owner":  "release",
         "done":  true
     }

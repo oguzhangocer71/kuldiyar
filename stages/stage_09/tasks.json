@@ -2,7 +2,7 @@
     {
         "id":  "S09-T1",
         "title":  "Kapı doğrulama: hub_streaming_ok",
-        "owner":  "pipeline",
+        "owner":  "godot",
         "done":  false
     },
     {
@@ -13,7 +13,7 @@
     },
     {
         "id":  "S09-T3",
-        "title":  "Çıktı paketi \u0026 SHA-256 kaydı: Canhisar Hub ve Bolge Gecisleri",
+        "title":  "Build/SHA-256 kaydı: Canhisar Hub ve Bolge Gecisleri",
         "owner":  "release",
         "done":  false
     }

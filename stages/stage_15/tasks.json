@@ -1,19 +1,19 @@
 [
     {
         "id":  "S15-T1",
-        "title":  "Kapı doğrulama: animatics_ok",
-        "owner":  "pipeline",
+        "title":  "Kapı doğrulama: fps_budget_met",
+        "owner":  "godot",
         "done":  false
     },
     {
         "id":  "S15-T2",
-        "title":  "Kanon ID \u0026 karar senkronu (PreFilm)",
+        "title":  "Kanon ID \u0026 karar senkronu (Polish)",
         "owner":  "canon",
         "done":  false
     },
     {
         "id":  "S15-T3",
-        "title":  "Çıktı paketi \u0026 SHA-256 kaydı: On-Film Animatik ve Storyboard",
+        "title":  "Build/SHA-256 kaydı: LOD, 4GB VRAM ve FPS Butcesi",
         "owner":  "release",
         "done":  false
     }

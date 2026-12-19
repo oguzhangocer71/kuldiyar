@@ -2,7 +2,7 @@
     {
         "id":  "S19-T1",
         "title":  "Kapı doğrulama: checksums_sealed",
-        "owner":  "pipeline",
+        "owner":  "godot",
         "done":  false
     },
     {
@@ -13,7 +13,7 @@
     },
     {
         "id":  "S19-T3",
-        "title":  "Çıktı paketi \u0026 SHA-256 kaydı: SHA-256 Surum Muhuru ve Arsiv",
+        "title":  "Build/SHA-256 kaydı: SHA-256 Surum Muhuru ve Arsiv",
         "owner":  "release",
         "done":  false
     }

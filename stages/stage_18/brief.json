@@ -1,9 +1,9 @@
 {
     "stage":  18,
     "phase":  "Release",
-    "title":  "Fragman, Ozet ve Paket Hazirligi",
-    "gate":  "press_kit_ok",
+    "title":  "Oyun Paketi, Yama ve Basın Kiti",
+    "gate":  "build_pkg_ok",
     "status":  "QUEUED_READY",
-    "base_head":  "367c7cd",
-    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+    "base_head":  "f5efa2f",
+    "generated_at":  "2026-12-19T05:48:41.0809185+03:00"
 }

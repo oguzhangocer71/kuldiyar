@@ -1,9 +1,9 @@
 {
     "stage":  15,
-    "phase":  "PreFilm",
-    "title":  "On-Film Animatik ve Storyboard",
-    "gate":  "animatics_ok",
+    "phase":  "Polish",
+    "title":  "LOD, 4GB VRAM ve FPS Butcesi",
+    "gate":  "fps_budget_met",
     "status":  "QUEUED_READY",
-    "base_head":  "367c7cd",
-    "generated_at":  "2026-12-19T05:47:49.8899371+03:00"
+    "base_head":  "f5efa2f",
+    "generated_at":  "2026-12-19T05:48:41.0809185+03:00"
 }
