@@ -1,11 +1,29 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://godot/stage7_vertical_slice/player_controller.gd" id="1_plr"]
+[ext_resource type="Script" path="res://godot/stage7_vertical_slice/state_machine.gd" id="2_sm"]
+[ext_resource type="Script" path="res://godot/stage7_vertical_slice/dash_state.gd" id="3_dash"]
+[ext_resource type="Script" path="res://godot/stage7_vertical_slice/attack_state.gd" id="4_atk"]
 
 [node name="Stage7VerticalSlice" type="Node3D"]
 
 [node name="PlayerRig" type="CharacterBody3D" parent="."]
+script = ExtResource("1_plr")
 
 [node name="CameraPivot" type="Node3D" parent="PlayerRig"]
 
 [node name="SpringArm3D" type="SpringArm3D" parent="PlayerRig/CameraPivot"]
 
 [node name="Camera3D" type="Camera3D" parent="PlayerRig/CameraPivot/SpringArm3D"]
+
+[node name="StateMachine" type="Node" parent="PlayerRig"]
+script = ExtResource("2_sm")
+initial_state = NodePath("Idle")
+
+[node name="Idle" type="Node" parent="PlayerRig/StateMachine"]
+
+[node name="Dash" type="Node" parent="PlayerRig/StateMachine"]
+script = ExtResource("3_dash")
+
+[node name="Attack" type="Node" parent="PlayerRig/StateMachine"]
+script = ExtResource("4_atk")
