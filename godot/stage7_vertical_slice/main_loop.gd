@@ -24,6 +24,14 @@ func _ready() -> void:
 		zone.zone_transition_requested.connect(_on_zone_transition)
 	_update_hud("READY")
 
+func _exit_tree() -> void:
+	for sys in [save_sys, hitstop_sys, vfx_sys]:
+		if is_instance_valid(sys):
+			if sys.get_parent() == null:
+				sys.free()
+			else:
+				sys.queue_free()
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("attack") and enemy and enemy.has_method("apply_damage"):
 		enemy.apply_damage(25.0)
