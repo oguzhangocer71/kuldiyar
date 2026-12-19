@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[node name="Stage7VerticalSlice" type="Node3D"]
+
+[node name="PlayerRig" type="CharacterBody3D" parent="."]
+
+[node name="CameraPivot" type="Node3D" parent="PlayerRig"]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="PlayerRig/CameraPivot"]
+
+[node name="Camera3D" type="Camera3D" parent="PlayerRig/CameraPivot/SpringArm3D"]
