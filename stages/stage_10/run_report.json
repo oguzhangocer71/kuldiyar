@@ -3,8 +3,8 @@
     "phase":  "Vertical",
     "title":  "Gorev, Envanter ve Kanon Diyalog",
     "gate":  "quest_canon_sync",
-    "status":  "AUTOMATED_STUB_READY",
-    "detail":  "Godot check stub: godot/stages/stage_10.gd",
-    "artifact_sha":  "26b9e2f24206f90e59cd67441758728c4509fdb33abe93f24dc65e0d1b781a8d",
-    "timestamp":  "2026-12-19T05:50:23.4786725+03:00"
+    "status":  "AUTO_READY",
+    "detail":  "Script synced: godot/stages/stage_10.gd",
+    "artifact_sha":  "f2384999900a1fe69fe0f7993e4b628be28501ea4ad89c3602c4eeec8b6a3795",
+    "timestamp":  "2026-12-19T05:51:01.8828064+03:00"
 }

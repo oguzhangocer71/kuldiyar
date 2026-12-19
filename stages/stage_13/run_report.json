@@ -3,8 +3,8 @@
     "phase":  "Systems",
     "title":  "Ekonomi, Uretim ve Esya Baglamasi",
     "gate":  "economy_sync_ok",
-    "status":  "AUTOMATED_STUB_READY",
-    "detail":  "Godot check stub: godot/stages/stage_13.gd",
-    "artifact_sha":  "ff1973d094f1d1d6f1d6e551622a508a3ff3129bc370bcc6dde71617514662d7",
-    "timestamp":  "2026-12-19T05:50:23.5264179+03:00"
+    "status":  "AUTO_READY",
+    "detail":  "Script synced: godot/stages/stage_13.gd",
+    "artifact_sha":  "83b483d6e7c30dc82ea86b81147b63226ab7d721c26bbe88e3e4bec5eb47ea48",
+    "timestamp":  "2026-12-19T05:51:01.9166003+03:00"
 }

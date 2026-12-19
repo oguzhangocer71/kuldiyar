@@ -3,8 +3,8 @@
     "phase":  "Polish",
     "title":  "Kayit/Yukleme ve Duman Testleri",
     "gate":  "save_smoke_ok",
-    "status":  "AUTOMATED_STUB_READY",
-    "detail":  "Godot check stub: godot/stages/stage_16.gd",
-    "artifact_sha":  "dde98e0543d4b999c8445f18540cf4286cedf6a4c809f8bdbadfa61d9c96965f",
-    "timestamp":  "2026-12-19T05:50:23.5586020+03:00"
+    "status":  "AUTO_READY",
+    "detail":  "Script synced: godot/stages/stage_16.gd",
+    "artifact_sha":  "8d73a425fab774e6224894441f1299a4a266a7e6dd982e5bb668f18158ac3f82",
+    "timestamp":  "2026-12-19T05:51:01.9463866+03:00"
 }

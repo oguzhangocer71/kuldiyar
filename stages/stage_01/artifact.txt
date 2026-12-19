@@ -1,5 +1,5 @@
 stage=1
 phase=Canon
 gate=ids_schema_ok
-status=PASSED
+status=AUTO_PASSED
 detail=Canon/infra verified

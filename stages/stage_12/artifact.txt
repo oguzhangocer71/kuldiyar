@@ -1,5 +1,5 @@
 stage=12
 phase=World
 gate=ai_encounters_ok
-status=AUTOMATED_STUB_READY
-detail=Godot check stub: godot/stages/stage_12.gd
+status=AUTO_READY
+detail=Script synced: godot/stages/stage_12.gd

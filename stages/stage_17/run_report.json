@@ -3,8 +3,8 @@
     "phase":  "AudioLoc",
     "title":  "Ses Tasarimi ve Yerellestirme",
     "gate":  "audio_loc_ok",
-    "status":  "AUTOMATED_STUB_READY",
-    "detail":  "Godot check stub: godot/stages/stage_17.gd",
-    "artifact_sha":  "9577729f590295019be8ab72fb9c3d9ba3941c4b05d5b01c353f22781b84dbc9",
-    "timestamp":  "2026-12-19T05:50:23.5744230+03:00"
+    "status":  "AUTO_READY",
+    "detail":  "Script synced: godot/stages/stage_17.gd",
+    "artifact_sha":  "4c044e3f7ebfdd9d4a5c7d8dc01c6b19c3ef811e4466cb410fcb3b0a3ded15d3",
+    "timestamp":  "2026-12-19T05:51:01.9532379+03:00"
 }

@@ -3,8 +3,8 @@
     "phase":  "Infra",
     "title":  "Git, CRLF ve Rollback Altyapisi",
     "gate":  "rollback_verified",
-    "status":  "PASSED",
+    "status":  "AUTO_PASSED",
     "detail":  "Canon/infra verified",
-    "artifact_sha":  "28e1707b4f6a4fd34e6f5eb40be74c6f06fe9a0687d37e610ac4e910f4c5d23f",
-    "timestamp":  "2026-12-19T05:50:23.0661866+03:00"
+    "artifact_sha":  "0691b6813cfff8f15ec513d366a4c060f3d053af6bba0c84073b08cd71dfc048",
+    "timestamp":  "2026-12-19T05:51:01.3918949+03:00"
 }

@@ -3,8 +3,8 @@
     "phase":  "Canon",
     "title":  "50 Karakter ve 80 Bestiary",
     "gate":  "roster_complete",
-    "status":  "PASSED",
+    "status":  "AUTO_PASSED",
     "detail":  "Canon/infra verified",
-    "artifact_sha":  "44fb0d34c751ad78d1d2997297bac4a24990b29c7f183d3225513f14b6e3402f",
-    "timestamp":  "2026-12-19T05:50:22.9549034+03:00"
+    "artifact_sha":  "50301a672193e231d8b109d643393e395078630919020c78b62d842667c393f7",
+    "timestamp":  "2026-12-19T05:51:01.2499224+03:00"
 }

@@ -3,8 +3,8 @@
     "phase":  "Infra",
     "title":  "CI Kapilari ve Dogrulayicilar",
     "gate":  "ci_green",
-    "status":  "PASSED",
+    "status":  "AUTO_PASSED",
     "detail":  "Canon/infra verified",
-    "artifact_sha":  "8c853f7bb0b18919bd20542321e2c27a42e0b214216e4d791d6f1b797d2fa731",
-    "timestamp":  "2026-12-19T05:50:23.2070153+03:00"
+    "artifact_sha":  "321363d69dd1b479447842982c1e1cc446e2de2072be4615472fd202d09e2655",
+    "timestamp":  "2026-12-19T05:51:01.5338604+03:00"
 }

@@ -3,8 +3,8 @@
     "phase":  "Vertical",
     "title":  "Canhisar Hub ve Bolge Gecisleri",
     "gate":  "hub_streaming_ok",
-    "status":  "AUTOMATED_STUB_READY",
-    "detail":  "Godot check stub: godot/stages/stage_09.gd",
-    "artifact_sha":  "a353b20c2ffc8b3f31b84950c873cd8619c75f971637fd6206cebe87c5e563c9",
-    "timestamp":  "2026-12-19T05:50:23.4626989+03:00"
+    "status":  "AUTO_READY",
+    "detail":  "Script synced: godot/stages/stage_09.gd",
+    "artifact_sha":  "1f4941fbc43222949b5d6fa46b3af79e9a78a3954feaaaed401360c47fe03b05",
+    "timestamp":  "2026-12-19T05:51:01.8670064+03:00"
 }

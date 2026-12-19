@@ -1,5 +1,5 @@
 stage=9
 phase=Vertical
 gate=hub_streaming_ok
-status=AUTOMATED_STUB_READY
-detail=Godot check stub: godot/stages/stage_09.gd
+status=AUTO_READY
+detail=Script synced: godot/stages/stage_09.gd

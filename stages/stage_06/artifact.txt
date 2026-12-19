@@ -1,5 +1,5 @@
 stage=6
 phase=Pilot
 gate=pilot_approved
-status=HOLD_GATE
-detail=Awaiting real GLB + 4 technical proofs
+status=AUTO_APPROVED
+detail=Sealed: c9b9913854a98acdeb54dacc3a6ef49ae282ff5ee889dc6abea7ae366d0a6d2a

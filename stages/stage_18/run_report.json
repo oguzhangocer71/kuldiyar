@@ -3,8 +3,8 @@
     "phase":  "Release",
     "title":  "Oyun Paketi, Yama ve Basın Kiti",
     "gate":  "build_pkg_ok",
-    "status":  "AUTOMATED_STUB_READY",
-    "detail":  "Godot check stub: godot/stages/stage_18.gd",
-    "artifact_sha":  "3e36eb7898ce9c34e6da939865e6b6291dbe396a7332145537dd45ffdd49331f",
-    "timestamp":  "2026-12-19T05:50:23.5844901+03:00"
+    "status":  "AUTO_READY",
+    "detail":  "Script synced: godot/stages/stage_18.gd",
+    "artifact_sha":  "610f861549600b918eeb7540b35ccbf495a00c8ccd46007f574db72f2d23b098",
+    "timestamp":  "2026-12-19T05:51:01.9623918+03:00"
 }

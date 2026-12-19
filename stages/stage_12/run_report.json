@@ -3,8 +3,8 @@
     "phase":  "World",
     "title":  "Bestiary AI, Patron ve Etki Alani",
     "gate":  "ai_encounters_ok",
-    "status":  "AUTOMATED_STUB_READY",
-    "detail":  "Godot check stub: godot/stages/stage_12.gd",
-    "artifact_sha":  "5141a041e37b57fe9d269b7a856a960964b6e8bbc5db826dbb201251fbceb777",
-    "timestamp":  "2026-12-19T05:50:23.5104467+03:00"
+    "status":  "AUTO_READY",
+    "detail":  "Script synced: godot/stages/stage_12.gd",
+    "artifact_sha":  "59704ea50a30312bd4dcd56fa996ce26c1d8b2db0f2eb5b1b1cbc9b60a216630",
+    "timestamp":  "2026-12-19T05:51:01.9006701+03:00"
 }

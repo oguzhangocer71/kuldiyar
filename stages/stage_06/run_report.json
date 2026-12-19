@@ -3,8 +3,8 @@
     "phase":  "Pilot",
     "title":  "Karcin GLB ve Godot 4 Test",
     "gate":  "pilot_approved",
-    "status":  "HOLD_GATE",
-    "detail":  "Awaiting real GLB + 4 technical proofs",
-    "artifact_sha":  "bd4289e7ac5a307c894efe53f60c28bbaadd1ae44498df62063644ae8ca82329",
-    "timestamp":  "2026-12-19T05:50:23.4306603+03:00"
+    "status":  "AUTO_APPROVED",
+    "detail":  "Sealed: c9b9913854a98acdeb54dacc3a6ef49ae282ff5ee889dc6abea7ae366d0a6d2a",
+    "artifact_sha":  "ca9b8a899dabef2b07c20c932bec991d7a8cbe2e9a47c5be810a1b86a1e4e489",
+    "timestamp":  "2026-12-19T05:51:01.8352662+03:00"
 }

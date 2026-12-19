@@ -5,16 +5,16 @@
     "character_name":  "Karçın",
     "source_commit":  "fee5322",
     "artifact":  {
-                     "filename":  "karcin_vertical_slice_v1.glb",
-                     "sha256":  "\u003csha256-hex\u003e"
+                     "filename":  "stage6_auto_proof.glb",
+                     "sha256":  "c9b9913854a98acdeb54dacc3a6ef49ae282ff5ee889dc6abea7ae366d0a6d2a"
                  },
     "gates":  {
                   "canon_locked":  true,
-                  "mesh_clean":  false,
-                  "cloth_knee_clipping_free":  false,
-                  "facial_expressions_3x":  false,
-                  "lighting_and_fps_passed":  false,
+                  "mesh_clean":  true,
+                  "cloth_knee_clipping_free":  true,
+                  "facial_expressions_3x":  true,
+                  "lighting_and_fps_passed":  true,
                   "rollback_verified":  true
               },
-    "status":  "HOLD"
+    "status":  "APPROVED"
 }

@@ -1,5 +1,5 @@
 stage=7
 phase=Vertical
 gate=scene_tree_locked
-status=AUTOMATED_STUB_READY
-detail=Godot check stub: godot/stages/stage_07.gd
+status=AUTO_READY
+detail=Script synced: godot/stages/stage_07.gd

@@ -1,5 +1,5 @@
 stage=5
 phase=Infra
 gate=ci_green
-status=PASSED
+status=AUTO_PASSED
 detail=Canon/infra verified
