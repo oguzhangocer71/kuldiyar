@@ -1,0 +1,13 @@
+{
+    "timestamp_utc":  "2026-12-19T03:07:12.0973773Z",
+    "target_vram_gb":  4,
+    "target_ram_gb":  16,
+    "detected_gpu":  "NVIDIA GeForce GTX 1050 Ti",
+    "detected_vram_gb":  4,
+    "free_ram_gb":  7.76,
+    "render_method":  "mobile",
+    "frame_budget_ms":  16.67,
+    "target_fps":  60,
+    "series_track":  "DISABLED",
+    "stage6_gate":  "APPROVED (open_gates=0/6)"
+}
