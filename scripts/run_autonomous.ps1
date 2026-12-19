@@ -11,7 +11,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
 if (-not (Test-Path ".git")) { throw ".git bulunamadi. Once git init + stage6-base al." }
-if (-not (git show-ref --verify --quiet "refs/tags/$BaseTag")) { git tag $BaseTag | Out-Null }
+if (-not (git show-ref --verify --quiet "refs/tags/$BaseTag")) { git tag -f $BaseTag | Out-Null }
 
 for ($i = 1; $i -le $MaxIterations; $i++) {
     $cp = "auto-cp-$i"
