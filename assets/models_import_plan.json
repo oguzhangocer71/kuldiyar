@@ -1,0 +1,28 @@
+{
+  "target_hardware": {
+    "gpu": "GTX 1050 Ti / 4 GB VRAM",
+    "ram_mb": 16384,
+    "fps_target": 60,
+    "frame_budget_ms": 16.67
+  },
+  "glb_limits": {
+    "player_rig_max_tris": 45000,
+    "enemy_rig_max_tris": 25000,
+    "zone_chunk_max_tris": 120000,
+    "max_texture_size": 2048,
+    "compression": "VRAM Uncompressed / Basis Universal (KHR_texture_basisu)"
+  },
+  "scene_tree_contract": [
+    "stage7_world (Node3D)",
+    "  PlayerRig (CharacterBody3D) -> Skeleton3D, AnimationTree, HitboxArea",
+    "  EnemyDummy (CharacterBody3D) -> Skeleton3D, HitFlashMesh, TelegraphMarker",
+    "  StreamingZone (Area3D) -> zone_transition_requested",
+    "  HudOverlay (CanvasLayer) -> StatusLabel, HP/Stamina/Flask"
+  ],
+  "godot_4_8_import_steps": [
+    "GLB dosyasini res://assets/models/ altina koy ve Scene/Mesh import ayarinda Tangent/LOD kontrol et.",
+    "AnimationPlayer cikarisini AnimationTree StateMachine ile bagla.",
+    "CollisionShape3D ve HitboxArea katmanlarini NavigationRegion3D ile hizala.",
+    "Kuldiyar.exe export oncesi headless smoke test ile dogrula."
+  ]
+}
